@@ -1,0 +1,19 @@
+{
+  "name": "sibill-qa-playwright",
+  "version": "1.0.0",
+  "description": "Automation testing SIBILL (LINKBIT Billing System) v1.1.6 dengan Playwright - Proyek Akhir Quality Assurance Kelompok Informatika 7B UPGRIS",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:pelanggan": "playwright test tests/pelanggan.spec.js",
+    "test:tagihan": "playwright test tests/tagihan.spec.js",
+    "test:pembayaran": "playwright test tests/pembayaran.spec.js",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5"
+  }
+}
